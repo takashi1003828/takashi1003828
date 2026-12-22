@@ -6,7 +6,7 @@
 | [Invader Game](https://github.com/takashi1003828/invadergame) | C++ / SDL2 | Actor・Componentによるゲーム開発基盤、オブジェクト管理 |
 | [3D to 2D Projection](https://github.com/takashi1003828/3D-to-2D-projection-cpp) | C++ / SDL2 | 3D座標の回転、透視投影、2D描画 |
 | [3D物理ゲーム試作](https://github.com/takashi1003828/Omori-game) | C# / Unity | 重さの変更と鎖の長さの変更が可能な枷の実装 |
-
+|[Unity横スクロールゲーム](https://github.com/takashi1003828/medusa)|C# / Unity | 背景にいるメデューサの視線を回避しながらプレイするアクションゲーム|
 ## 使用技術
 
 - C / C++ / C# / Python
